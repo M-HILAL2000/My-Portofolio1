@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/main.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:slnt,wght@-11..11,200..1000&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="#home" class="logo"> < HILAL .> </a>
+
+      <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#" class="active" style="--i: 1">Home</a>
+        <a href="#" style="--i: 2">Services</a>
+        <a href="#" style="--i: 3">Resume</a>
+        <a href="#" style="--i: 4">Portfolio</a>
+        <a href="#" style="--i: 5">Contact</a>
+      </nav>
+    </header>
+    <!-- Home Section  -->
+    <section class="home active" id="home">
+      <div class="home-detail">
+        <h3 class="Hello">Hello, it's Me</h3>
+        <h1>MOHAMMED HILAL</h1>
+        <h2>
+          I'm a
+          <span style="--i: 4" data-text="Web Developer">Web Developer</span>
+          <span style="--i: 3" data-text="Programer">Programer</span>
+          <span style="--i: 2" data-text="Designer">Designer</span>
+          <span style="--i: 1" data-text="Pharmacist">Pharmacist</span>
+        </h2>
+        <p>
+          Frontend Engineer with 1+ years of experience in React, TypeScript,<br />
+          and modern web technologies.
+        </p>
+        <div class="btn-sci">
+          <a
+            href="https://drive.usercontent.google.com/u/0/uc?id=1hx_plzN6AlmJe4m6bUCb9-Z2uEhgiVCx&export=download"
+            class="btn"
+            download="CV"
+            >Downloud CV</a
+          >
+          <div class="sci">
+            <a
+              href="https://github.com/M-HILAL2000/Hilal-Portfolio1.git"
+              target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="https://www.facebook.com/share/1BAYxHb3o7/" target="_blank"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/mo7amed__hilal?igsh=bGI5cWhwMHltY2F3"
+              target="_blank"
+              ><i class="fa-brands fa-square-instagram"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/mohamed-hilal-b23286381?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="home-img">
+        <!-- <input type="file" id="imageInput" accept="image/png, image/jpg"> -->
+        <div class="img-box">
+          <div class="img-item">
+            <div class="home-imgHover"></div>
+            <img src="img/logo.png" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services section -->
+    <section class="services">
+      <h2 class="heading">My <span>Services</span></h2>
+      <div class="services-container">
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-code"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>Web Develpment</h3>
+          <p>
+            Built responsive web applications with improved performance and
+            cross-browser compatibility.
+          </p>
+        </div>
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-paintbrush"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Turning Complexity Into Beautiful Simplicity.</p>
+        </div>
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>SEO</h3>
+          <p>
+            Making Your Website Appear At The Top When People Search For Your
+            Services.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- resume section  -->
+    <section class="resume">
+      <div class="resume-container">
+        <div class="resume-box first">
+          <h2 class="main">Why Hire Me?</h2>
+          <p class="desc">
+            I Am a professional Frontend Developer with expertise in React and
+            modern web technologies. Self-taught professional who transformed
+            from beginner to skilled developer
+          </p>
+          <button class="resume-btn active">Experience</button>
+          <button class="resume-btn">Education</button>
+          <button class="resume-btn">Skills</button>
+          <button class="resume-btn">About Me</button>
+        </div>
+        <div class="resume-box second">
+          <div class="resume-detail experience active">
+            <h2 class="heading">My <span>Experience</span></h2>
+            <p class="desc">
+              Frontend Engineer with 1+ years of experience in React,
+              TypeScript, and modern web technologies.
+            </p>
+            <div class="resume-list">
+              <div class="resume-item">
+                <p class="year">Jan 2024 - present</p>
+                <h3>Frontend Developer</h3>
+                <p class="company">
+                  Self-Taught Frontend Developer & Freelancer
+                </p>
+                <p>
+                  Developed responsive web applications using React and
+                  TypeScript
+                </p>
+              </div>
+              <!-- <div class="resume-item">
+                <p class="year">2022 - 2023</p>
+                <h3>Full Stack Developer</h3>
+                <p class="company">Google</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div> -->
+              <div class="resume-item">
+                <p class="year">Jan 2024 - present</p>
+                <h3>UX/UI Designer</h3>
+                <p class="company">
+                  Self-Taught Frontend Developer & Freelancer
+                </p>
+                <p>You Can See Projects In My Portfolio</p>
+              </div>
+              <!-- <div class="resume-item">
+                <p class="year">2020 - 2021</p>
+                <h3>Backend Developer</h3>
+                <p class="company">Abc Corp.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2019 - 2020</p>
+                <h3>Frontend Developer</h3>
+                <p class="company">YouTube</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2023 - present</p>
+                <h3>Frontend Developer</h3>
+                <p class="company">Abc Corp.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div> -->
+            </div>
+          </div>
+          <div class="resume-detail Education">
+            <h2 class="heading">My <span>Education</span></h2>
+            <p class="desc">
+              Completed comprehensive courses in React, TypeScript, and
+              JavaScript. Built multiple freelance projects demonstrating
+              proficiency in modern frontend technologies. Continuous learning
+              through online platforms and hands-on development.
+            </p>
+            <div class="resume-list">
+              <!-- <div class="resume-item">
+                <p class="year">2024 - present</p>
+                <h3>Pharmacist</h3>
+                <p class="company">Abc Corp.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div> -->
+              <!-- <div class="resume-item">
+                <p class="year">2023 - 2025</p>
+                <h3>Manager Of Pharmacy</h3>
+                <p class="company">Google</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2021 - 2023</p>
+                <h3>Chift Manager</h3>
+                <p class="company">Abc Corp.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2020 - 2021</p>
+                <h3>Study Of Pharmacy</h3>
+                <p class="company">Abc Corp.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2019 - 2020</p>
+                <h3>Lorem ipsum dolor sit amet.</h3>
+                <p class="company">YouTube</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                </p>
+              </div> -->
+              <div class="resume-item">
+                <p class="year">Jan 2024 - present</p>
+                <h3>Frontend Developer</h3>
+                <p class="company">
+                  Self-Taught Frontend Developer & Freelancer
+                </p>
+                <p>
+                  Built multiple freelance projects demonstrating proficiency in
+                  modern frontend technologies. Continuous learning through
+                  online platforms and hands-on development.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!--##########################################-->
+          <div class="resume-detail skills">
+            <h2 class="heading">My <span>Skills</span></h2>
+            <div class="container0">
+              <div class="container1" id="skills">
+                <h1 class="heading1">Technical Skills</h1>
+                <div class="technical-bars">
+                  <div class="bar">
+                    <div class="info">
+                      <i style="color: #c95d2e" class="fa-brands fa-html5"></i>
+                      <span>HTML</span>
+                    </div>
+                    <div class="progress-line html">
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="bar">
+                    <div class="info">
+                      <i style="color: #147bbc" class="fa-brands fa-css3"></i>
+                      <span>CSS</span>
+                    </div>
+                    <div class="progress-line css">
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="bar">
+                    <div class="info">
+                      <i style="color: #b0bc1e" class="fa-brands fa-js"></i>
+                      <span>JavaScript</span>
+                    </div>
+                    <div class="progress-line javascript">
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="bar">
+                    <div class="info">
+                      <img src="img/tailwind css.png" alt="" />
+                      <span>TailwindCSS</span>
+                    </div>
+                    <div class="progress-line tailwindcss">
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="bar">
+                    <div class="info">
+                      <i style="color: #69bcbc" class="fa-brands fa-react"></i>
+                      <span>React</span>
+                    </div>
+                    <div class="progress-line react">
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="container1">
+                <h1 class="heading1">Technical Skills</h1>
+                <h1 class="heading1"></h1>
+                <div class="radial-bars">
+                  <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                      <circle
+                        class="progress-bar"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                      <circle
+                        class="path path-1"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                    </svg>
+                    <div class="percentage">90%</div>
+                    <div class="text">Creativity</div>
+                  </div>
+                  <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                      <circle
+                        class="progress-bar"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                      <circle
+                        class="path path-2"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                    </svg>
+                    <div class="percentage">95%</div>
+                    <div class="text">Comunication</div>
+                  </div>
+                  <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                      <circle
+                        class="progress-bar"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                      <circle
+                        class="path path-3"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                    </svg>
+                    <div class="percentage">80%</div>
+                    <div class="text">Promlem Solving</div>
+                  </div>
+                  <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                      <circle
+                        class="progress-bar"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                      <circle
+                        class="path path-4"
+                        cx="100"
+                        cy="100"
+                        r="80"
+                      ></circle>
+                    </svg>
+                    <div class="percentage">85%</div>
+                    <div class="text">Team Work</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--##########################################-->
+
+          <div class="resume-detail about">
+            <h2 class="heading">About <span>Me</span></h2>
+            <p class="desc">Junior Frontend Developer</p>
+            <div class="resume-list">
+              <div class="resume-item">
+                <p>Name <span>Mohammed Hilal</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Gender <span>Male</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Age <span>25</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Status <span>Engaged</span></p>
+              </div>
+              <div class="resume-item">
+                <p>City <span>Tanta</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Nationality <span>Egyption</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Experience <span>1+ Years</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Full Time <span>Available</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Freelance <span>Available</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Phone <span>(+20) 102 183 5921</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Email <span>mo7amedhilal4220@gmail.com</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Languages <span>Arabic, English, German</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- portfolio section  -->
+    <section class="portfolio">
+      <h2 class="heading">Latest <span>Project</span></h2>
+      <div class="portfolio-container">
+        <div class="portfolio-box one">
+          <div class="portfolio-detail active">
+            <p class="numb">01</p>
+            <h3>Hangman Game</h3>
+            <p>Frontend Project For Thinking.</p>
+            <div class="tech">
+              <p>HTML5, CSS3, JavaScript</p>
+            </div>
+            <div class="live-github">
+              <a
+                href="https://m-hilal2000.github.io/Hangman-Game/"
+                target="_blank"
+                ><i class="fa-solid fa-arrow-left"></i
+                ><span>Live Project</span></a
+              >
+              <a
+                href="https://github.com/M-HILAL2000/Hangman-Game.git"
+                target="_blank"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+          <div class="portfolio-detail">
+            <p class="numb">02</p>
+            <h3>Kasper Project</h3>
+            <p>Frontend Web Project.</p>
+            <div class="tech">
+              <p>HTML5, CSS3</p>
+            </div>
+            <div class="live-github">
+              <a href="https://m-hilal2000.github.io/Kasper/" target="_blank"
+                ><i class="fa-solid fa-arrow-left"></i
+                ><span>Live Project</span></a
+              >
+              <a
+                href="https://github.com/M-HILAL2000/Kasper.git"
+                target="_blank"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+          <div class="portfolio-detail">
+            <p class="numb">03</p>
+            <h3>Hilal Web Project</h3>
+            <p>Frontend Web Project.</p>
+            <div class="tech">
+              <p>HTML5, CSS3</p>
+            </div>
+            <div class="live-github">
+              <a
+                href="https://m-hilal2000.github.io/hilalproject/"
+                target="_blank"
+                ><i class="fa-solid fa-arrow-left"></i
+                ><span>Live Project</span></a
+              >
+              <a
+                href="https://github.com/M-HILAL2000/hilalproject.git"
+                target="_blank"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+          <div class="portfolio-detail">
+            <p class="numb">04</p>
+            <h3>Guess The Word</h3>
+            <p>Frontend Game To Test Your Intelligence</p>
+            <div class="tech">
+              <p>HTML5, CSS3, JavaScript</p>
+            </div>
+            <div class="live-github">
+              <a
+                href="https://m-hilal2000.github.io/Guess-The-Word/"
+                target="_blank"
+                ><i class="fa-solid fa-arrow-left"></i
+                ><span>Live Project</span></a
+              >
+              <a
+                href="https://github.com/M-HILAL2000/guess-game.git"
+                target="_blank"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+          <div class="portfolio-detail">
+            <p class="numb">05</p>
+            <h3>Memory Game</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus,
+              corrupti.
+            </p>
+            <div class="tech">
+              <p>HTML5, CSS3, JavaScript</p>
+            </div>
+            <div class="live-github">
+              <a
+                href="https://m-hilal2000.github.io/Memory-Game1/"
+                target="_blank"
+                ><i class="fa-solid fa-arrow-left"></i
+                ><span>Live Project</span></a
+              >
+              <a
+                href="https://github.com/M-HILAL2000/Memory-Game1.git"
+                target="_blank"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+          <div class="portfolio-detail">
+            <p class="numb">06</p>
+            <h3>Dasheboard</h3>
+            <p>Frontend Web Project.</p>
+            <div class="tech">
+              <p>HTML5, CSS3</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-arrow-left"></i
+                ><span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-box tow">
+          <div class="portfolio-carousel">
+            <div class="img-slide">
+              <div class="img-item">
+                <img src="img/portfolio1.jpg" />
+              </div>
+              <div class="img-item">
+                <img src="img/portfolio2.jpeg" />
+              </div>
+              <div class="img-item">
+                <img src="img/portfolio3_PhotoGrid.png" />
+              </div>
+              <div class="img-item">
+                <img src="img/portfolio5_PhotoGrid.png" />
+              </div>
+              <div class="img-item">
+                <img src="img/unblurimageai_portfolio6.jpeg" />
+              </div>
+              <div class="img-item">
+                <img src="img/portfolio4_PhotoGrid.png" />
+              </div>
+            </div>
+          </div>
+          <div class="navigation">
+            <button class="arrow-left">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="arrow-right">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section  -->
+    <section class="contact">
+      <div class="contact-container">
+        <div class="contact-box q1">
+          <h2>Let's Work Together</h2>
+          <p class="desc">You Can Contact With Me Through:</p>
+          <div class="contact-detail">
+            <i class="fa-solid fa-phone"></i>
+            <div class="detail one">
+              <p>Phone</p>
+              <p>(+20) 102-183-5921</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-envelope"></i>
+            <div class="detail tow">
+              <p>Email</p>
+              <p>mo7amedhilal4220@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-location-dot width"></i>
+            <div class="detail three">
+              <p>Address</p>
+              <p>Hassan Radwan, Tanta</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-box q2">
+          <form action="">
+            <h2 class="heading">Contact <span>Me!</span></h2>
+            <div class="field-box">
+              <input type="text" placeholder="Full Name" required />
+              <input type="email" placeholder="Email Address" required />
+              <input type="text" placeholder="Phone Number" required />
+              <input type="text" placeholder="Email Subject" required />
+              <textarea
+                name=""
+                id=""
+                placeholder="Your Message"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- ####################################################### -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
